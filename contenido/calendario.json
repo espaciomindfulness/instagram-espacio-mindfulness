@@ -995,7 +995,7 @@
     {
       "id": "post63-brindis",
       "tipo": "carrusel",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha": "2026-11-29",
       "hora": "19:00",
       "caption": "Comer en diciembre sin pelearte con la comida.\n\nCuatro ideas para una época de brindis y sobremesas 👉 deslizá.\n\nLa primera cambia el enfoque: el problema rara vez es la comida. Es comer sin registrar que estás comiendo — de pie, hablando, con el plato apoyado en cualquier lado. Después queda la sensación de haber comido mucho sin haber disfrutado nada.\n\nY la cuarta es la más simple y la que más cambia: sentate. Comer sentado y con el plato servido convierte el picoteo infinito en una comida con principio y final.\n\nNo es un plan de alimentación. Es prestar atención a algo que hacemos varias veces por día con la cabeza en otro lado 🌿\n\n#Mindfulness #MBSR #MindfulnessArgentina #SaludMental #Ansiedad #ReduccionDeEstres #EspacioMindfulness",
@@ -1006,7 +1006,9 @@
         "post63_brindis_4.jpg",
         "post63_brindis_5.jpg",
         "post63_brindis_6.jpg"
-      ]
+      ],
+      "publicado_en": "2026-11-30T09:34:59-03:00",
+      "media_id": "18112736672222259"
     },
     {
       "id": "post64-hoy-vence",
