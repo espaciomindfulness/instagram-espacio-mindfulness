@@ -1013,11 +1013,13 @@
     {
       "id": "post64-hoy-vence",
       "tipo": "imagen",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha": "2026-11-30",
       "hora": "09:30",
       "caption": "Hoy es el último día de matrícula bonificada para las formaciones 2027.\n\nSi venías dándole vueltas al Instructorado o al Diplomado, hoy es la fecha.\n\nEscribinos por WhatsApp y resolvemos las dudas que te queden — cómo se cursa, qué se ve, si es para vos. Sin compromiso 🌿\n\n#Mindfulness #MBSR #Psicologia #ACT #Psicoterapia #FormacionProfesional #SaludMental #EspacioMindfulness",
-      "archivo": "post64_hoy_vence.jpg"
+      "archivo": "post64_hoy_vence.jpg",
+      "publicado_en": "2026-12-01T18:40:54-03:00",
+      "media_id": "18093840605244528"
     },
     {
       "id": "post65-volver-a-empezar",
