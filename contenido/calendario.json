@@ -1024,11 +1024,13 @@
     {
       "id": "post65-volver-a-empezar",
       "tipo": "imagen",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha": "2026-12-02",
       "hora": "09:30",
       "caption": "La práctica que dejaste en marzo todavía te espera.\n\nNadie sostiene una práctica sin interrupciones. Ni los que enseñamos.\n\nLa diferencia entre quien medita hace diez años y quien abandonó no es que uno no se haya ido. Es que volvió más veces.\n\nDiciembre parece el peor mes para retomar, y por eso mismo es un buen lugar para probar que no hace falta esperar a enero 🌿\n\n#Mindfulness #MBSR #MindfulnessArgentina #SaludMental #Ansiedad #ReduccionDeEstres #EspacioMindfulness",
-      "archivo": "post65_volver.jpg"
+      "archivo": "post65_volver.jpg",
+      "publicado_en": "2026-12-02T14:06:22-03:00",
+      "media_id": "18029934374926324"
     }
   ]
 }
