@@ -1046,7 +1046,7 @@
     {
       "id": "post67-lista",
       "tipo": "carrusel",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha": "2026-12-08",
       "hora": "19:00",
       "caption": "Diciembre no entra en una agenda 👉 deslizá.\n\nA esta altura del año la lista crece más rápido de lo que se tacha. Y buena parte de lo que tiene adentro no es urgente: es costumbre.\n\nCuatro cosas que podés sacar sin que pase nada:\n\n1. Lo que en realidad es de enero\n2. Ver a todo el mundo antes de las fiestas\n3. El regalo perfecto\n4. Cerrar el año «bien»\n\nSacar algo de la lista no es fallar. Es elegir dónde poner la energía que queda.\n\nGuardalo para esta semana y mandáselo a quien esté corriendo 🌿\n\n#Mindfulness #MBSR #MindfulnessArgentina #SaludMental #Ansiedad #ReduccionDeEstres #EspacioMindfulness",
@@ -1057,7 +1057,9 @@
         "post67_lista_4.jpg",
         "post67_lista_5.jpg",
         "post67_lista_6.jpg"
-      ]
+      ],
+      "publicado_en": "2026-12-08T22:58:09-03:00",
+      "media_id": "18060529913805090"
     },
     {
       "id": "post68-frase-fecha",
