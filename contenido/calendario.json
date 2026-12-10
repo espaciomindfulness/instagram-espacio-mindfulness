@@ -1087,13 +1087,15 @@
     },
     {
       "id": "flyer-charla-10dic",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha": "2026-12-10",
       "hora": "17:45",
       "solo_ese_dia": true,
       "caption": "HOY, 20 hs · Charla abierta y gratuita para colegas.\n\nGuiás una práctica breve en sesión. De pronto el paciente abre los ojos, llorando, y dice que no puede seguir.\n\n¿Es el trabajo empezando a funcionar, o hay que parar?\n\nDe eso habla hoy a las 20 el Lic. Christian D. Arpa (@chris.mind2), en una charla abierta y gratuita por Zoom: «Mindfulness en el consultorio. Cómo guiar una práctica breve (y qué hacer si el paciente se angustia)».\n\nUna hora, en vivo, con una práctica guiada y espacio para preguntas al final.\n\nEscribinos por mensaje privado y te mandamos el enlace de inscripción. Si no podés estar en vivo, inscribite igual: después llega la grabación 🌿\n\n#Mindfulness #MBSR #Psicologia #ACT #Psicoterapia #FormacionProfesional #SaludMental #EspacioMindfulness",
       "tipo": "imagen",
-      "archivo": "flyer_charla_10dic.jpg"
+      "archivo": "flyer_charla_10dic.jpg",
+      "publicado_en": "2026-12-10T18:00:22-03:00",
+      "media_id": "18104588762422994"
     },
     {
       "id": "post69-pausa",
