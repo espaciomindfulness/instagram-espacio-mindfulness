@@ -1064,11 +1064,13 @@
     {
       "id": "post68-frase-fecha",
       "tipo": "imagen",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha": "2026-12-10",
       "hora": "09:30",
       "caption": "El 31 es una fecha, no un examen.\n\nNo hay que llegar con todo resuelto. El calendario cambia de número y vos seguís siendo la misma persona, con el mismo derecho a ir de a poco.\n\n¿Qué te estás exigiendo terminar antes de fin de año que podría esperar? 🌿\n\n#Mindfulness #MBSR #MindfulnessArgentina #SaludMental #Ansiedad #ReduccionDeEstres #EspacioMindfulness",
-      "archivo": "post68_frase_fecha.jpg"
+      "archivo": "post68_frase_fecha.jpg",
+      "publicado_en": "2026-12-10T17:33:03-03:00",
+      "media_id": "18114373544215592"
     },
     {
       "id": "reel-charla-10dic",
