@@ -1100,7 +1100,7 @@
     {
       "id": "post69-pausa",
       "tipo": "carrusel",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha": "2026-12-12",
       "hora": "19:00",
       "caption": "Una pausa de un minuto, para usar en medio del apuro 👉 deslizá.\n\nCuatro pasos: frenar, respirar una vez entera, mirar qué hay, seguir.\n\nNo es una técnica para relajarse. Es un minuto para darte cuenta de dónde estás antes de seguir. Se puede hacer en la fila del súper, en el auto antes de bajar o antes de contestar un mensaje que te enojó.\n\nGuardalo y probalo hoy 🌿\n\n#Mindfulness #MBSR #MindfulnessArgentina #SaludMental #Ansiedad #ReduccionDeEstres #EspacioMindfulness",
@@ -1111,7 +1111,9 @@
         "post69_pausa_4.jpg",
         "post69_pausa_5.jpg",
         "post69_pausa_6.jpg"
-      ]
+      ],
+      "publicado_en": "2026-12-13T20:56:50-03:00",
+      "media_id": "18113123536903564"
     },
     {
       "id": "post70-instructorado-dic",
