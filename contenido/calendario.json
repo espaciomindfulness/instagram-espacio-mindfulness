@@ -1118,11 +1118,12 @@
     {
       "id": "post70-instructorado-dic",
       "tipo": "imagen",
-      "estado": "pendiente",
+      "estado": "vencido",
       "fecha": "2026-12-14",
       "hora": "09:30",
       "caption": "¿Hiciste el MBSR y pensaste alguna vez en enseñarlo?\n\nEl Instructorado en Mindfulness 2027 arranca el sábado 10 de abril.\n\nUn sábado al mes, de abril a diciembre: cinco encuentros en vivo por Zoom y cuatro presenciales en Villa Urquiza.\n\nEl requisito es haber hecho el programa MBSR de ocho semanas.\n\nEscribinos por WhatsApp y te pasamos el temario completo 🌿\n\n#Mindfulness #MBSR #Psicologia #ACT #Psicoterapia #FormacionProfesional #SaludMental #EspacioMindfulness",
-      "archivo": "post70_instructorado.jpg"
+      "archivo": "post70_instructorado.jpg",
+      "nota": "Se paso mas de 36h de 2026-12-14 09:30 sin publicarse."
     },
     {
       "id": "post71-ausencias",
