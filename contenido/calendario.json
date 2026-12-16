@@ -1128,7 +1128,7 @@
     {
       "id": "post71-ausencias",
       "tipo": "carrusel",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha": "2026-12-16",
       "hora": "19:00",
       "caption": "Cuando las fiestas duelen 👉 deslizá.\n\nPara mucha gente diciembre no es una fiesta: es la primera mesa sin alguien, o la décima, que también pesa.\n\nCuatro cosas que pueden ayudar:\n\n1. No tenés que estar bien\n2. Se puede cambiar el ritual\n3. Nombrar ayuda\n4. Quedarte un rato también es ir\n\nNo hay una forma correcta de pasar las fiestas con una ausencia. Hay la que podés este año.\n\nSi conocés a alguien que va a tener una silla vacía, mandale esto 🌿\n\n#Mindfulness #MBSR #MindfulnessArgentina #SaludMental #Ansiedad #ReduccionDeEstres #EspacioMindfulness",
@@ -1139,7 +1139,9 @@
         "post71_ausencias_4.jpg",
         "post71_ausencias_5.jpg",
         "post71_ausencias_6.jpg"
-      ]
+      ],
+      "publicado_en": "2026-12-16T19:49:31-03:00",
+      "media_id": "17916362238597162"
     },
     {
       "id": "post72-frase-presente",
