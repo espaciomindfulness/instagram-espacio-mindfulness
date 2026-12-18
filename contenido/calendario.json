@@ -1146,11 +1146,13 @@
     {
       "id": "post72-frase-presente",
       "tipo": "imagen",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha": "2026-12-18",
       "hora": "09:30",
       "caption": "Estar presente no es estar contento.\n\nEs estar acá con lo que hay, también cuando lo que hay no es lindo.\n\nLa atención plena no busca buen ánimo: busca menos pelea con lo que ya está pasando 🌿\n\n#Mindfulness #MBSR #MindfulnessArgentina #SaludMental #Ansiedad #ReduccionDeEstres #EspacioMindfulness",
-      "archivo": "post72_frase_presente.jpg"
+      "archivo": "post72_frase_presente.jpg",
+      "publicado_en": "2026-12-18T12:58:59-03:00",
+      "media_id": "17919659523513203"
     },
     {
       "id": "post73-diplomado-dic",
