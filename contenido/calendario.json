@@ -1157,11 +1157,13 @@
     {
       "id": "post73-diplomado-dic",
       "tipo": "imagen",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha": "2026-12-20",
       "hora": "09:30",
       "caption": "Diplomado en Psicoterapia Basada en Procesos — cohorte 2027.\n\nPara profesionales de la salud mental. Mindfulness, ACT y compasión integrados en un solo marco.\n\nNueve encuentros en vivo por Zoom, un martes por mes, más el cierre presencial. Arranca el martes 13 de abril.\n\nEscribinos por WhatsApp y te pasamos el programa completo 🌿\n\n#Mindfulness #MBSR #Psicologia #ACT #Psicoterapia #FormacionProfesional #SaludMental #EspacioMindfulness",
-      "archivo": "post73_diplomado.jpg"
+      "archivo": "post73_diplomado.jpg",
+      "publicado_en": "2026-12-20T12:56:35-03:00",
+      "media_id": "18402270733160406"
     },
     {
       "id": "post74-escuchar",
