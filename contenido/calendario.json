@@ -1185,12 +1185,14 @@
     {
       "id": "post75-nochebuena",
       "tipo": "imagen",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha": "2026-12-24",
       "hora": "09:30",
       "caption": "Felices fiestas.\n\nQue esta noche haya un rato, aunque sea corto, en el que no tengas que estar en ningún otro lado.\n\nGracias por acompañarnos este año 🌿\n\n#Mindfulness #MBSR #MindfulnessArgentina #SaludMental #Ansiedad #ReduccionDeEstres #EspacioMindfulness",
       "solo_ese_dia": true,
-      "archivo": "post75_nochebuena.jpg"
+      "archivo": "post75_nochebuena.jpg",
+      "publicado_en": "2026-12-24T11:30:03-03:00",
+      "media_id": "18121957421084532"
     },
     {
       "id": "post76-vacaciones",
