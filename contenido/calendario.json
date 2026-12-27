@@ -1197,7 +1197,7 @@
     {
       "id": "post76-vacaciones",
       "tipo": "carrusel",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha": "2026-12-27",
       "hora": "19:00",
       "caption": "Por qué cuesta desenchufarse 👉 deslizá.\n\nLos primeros días de vacaciones no descansan a nadie, y es normal:\n\n1. El cuerpo llega antes que la cabeza\n2. El celular viaja con vos\n3. No hacer nada da culpa\n4. No hay que aprovechar cada minuto\n\nDale unos días. Guardalo para la primera mañana de vacaciones 🌿\n\n#Mindfulness #MBSR #MindfulnessArgentina #SaludMental #Ansiedad #ReduccionDeEstres #EspacioMindfulness",
@@ -1208,7 +1208,9 @@
         "post76_vacaciones_4.jpg",
         "post76_vacaciones_5.jpg",
         "post76_vacaciones_6.jpg"
-      ]
+      ],
+      "publicado_en": "2026-12-27T19:42:10-03:00",
+      "media_id": "17918936478574073"
     },
     {
       "id": "post77-gracias",
