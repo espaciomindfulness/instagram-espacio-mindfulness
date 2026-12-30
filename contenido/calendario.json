@@ -1215,11 +1215,13 @@
     {
       "id": "post77-gracias",
       "tipo": "imagen",
-      "estado": "pendiente",
+      "estado": "publicado",
       "fecha": "2026-12-30",
       "hora": "09:30",
       "caption": "Gracias por este año.\n\nA cada persona que se sentó a practicar con nosotros, en una sala o frente a una pantalla.\n\nNos vemos en 2027 🌿\n\n#Mindfulness #MBSR #MindfulnessArgentina #SaludMental #Ansiedad #ReduccionDeEstres #EspacioMindfulness",
-      "archivo": "post77_gracias.jpg"
+      "archivo": "post77_gracias.jpg",
+      "publicado_en": "2026-12-30T11:48:12-03:00",
+      "media_id": "18043825118852347"
     }
   ]
 }
